@@ -2,7 +2,7 @@
 
 ## Contexto
 
-Este proyecto se realizó el semestre pasado en la materia de **Sistemas de Información** como una **prueba de concepto** para la empresa de calzado *Zodiac*. Por tiempos muy ajustados (aprox. una semana efectiva de desarrollo), priorizamos **funcionalidad por encima de la estética**. El objetivo fue pasar de un manejo en **Excel** a una solución web mínima para **gestionar inventario**: permitir crear pedidos, generar y pegar **códigos QR** en las cajas de los zapatos, y luego **leer esos QR** para actualizar estados (p. ej., Pendientes, Producción, Bodega, Completado, Entregado) y consultar el **stock** con filtros básicos.
+Este proyecto se realizó el semestre pasado en la materia de **Sistemas de Información** como una **prueba de concepto** para la empresa de calzado *Zodiak*. Por tiempos muy ajustados (aprox. una semana efectiva de desarrollo), priorizamos **funcionalidad por encima de la estética**. El objetivo fue pasar de un manejo en **Excel** a una solución web mínima para **gestionar inventario**: permitir crear pedidos, generar y pegar **códigos QR** en las cajas de los zapatos, y luego **leer esos QR** para actualizar estados (p. ej., Pendientes, Producción, Bodega, Completado, Entregado) y consultar el **stock** con filtros básicos.
 En resumen, el resultado es un **MVP** que demuestra el flujo principal (pedido → QR → actualización de estado → stock), dejando pendientes mejoras de diseño, validaciones avanzadas y procesos más completos para una versión productiva.
 
 
