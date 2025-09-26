@@ -1,4 +1,4 @@
-# Documentación del Taller 1 – Arquitectura de Software 2025-2
+# Taller 1 – Arquitectura de Software 2025-2
 
 ## Contexto
 
