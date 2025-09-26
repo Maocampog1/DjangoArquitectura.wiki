@@ -6,11 +6,9 @@ Este proyecto se realizó el semestre pasado en la materia de **Sistemas de Info
 En resumen, el resultado es un **MVP** que demuestra el flujo principal (pedido → QR → actualización de estado → stock), dejando pendientes mejoras de diseño, validaciones avanzadas y procesos más completos para una versión productiva.
 
 
-# Documentación 
-
 ## Índice
 
-- [Contexto](docs/contexto.md)
+
 - [Actividad 1 – Repositorio en GitHub](docs/actividad-1-repositorio.md)
 - [Actividad 2 – Revisión autocrítica (Calidad)](docs/actividad-2-calidad.md)
 - [Actividad 3 – Inversión de Dependencias](docs/actividad-3-inversion-dependencias.md)
